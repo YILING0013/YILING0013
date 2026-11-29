@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "login": "YILING0013",
-  "generated_at": "2026-11-28T08:57:19.774015+00:00",
+  "generated_at": "2026-11-29T08:51:37.507926+00:00",
   "period": {
-    "start": "2025-11-28",
-    "end": "2026-11-27",
+    "start": "2025-11-29",
+    "end": "2026-11-28",
     "timezone": "UTC",
     "days": 365
   },
@@ -18,15 +18,15 @@
     ]
   },
   "totals": {
-    "stars": 7156,
-    "forks": 1171,
+    "stars": 7158,
+    "forks": 1172,
     "followers": 225,
     "public_owned_repositories": 15,
     "public_nonfork_repositories": 15,
-    "contributions": 96,
-    "active_days": 44,
+    "contributions": 95,
+    "active_days": 43,
     "longest_streak": 9,
-    "commits": 89,
+    "commits": 88,
     "pull_requests": 1,
     "issues": 1,
     "reviews": 0,
@@ -38,8 +38,8 @@
     {
       "name": "AI_NovelGenerator",
       "url": "https://github.com/YILING0013/AI_NovelGenerator",
-      "stars": 6558,
-      "forks": 1133,
+      "stars": 6561,
+      "forks": 1134,
       "languages": {
         "Python": 4255700,
         "TypeScript": 3303378,
@@ -51,7 +51,7 @@
     {
       "name": "ChangeFolderIcon",
       "url": "https://github.com/YILING0013/ChangeFolderIcon",
-      "stars": 319,
+      "stars": 318,
       "forks": 8,
       "languages": {
         "C#": 98724,
@@ -287,20 +287,12 @@
   ],
   "days": [
     {
-      "date": "2025-11-28",
-      "contributionCount": 1,
-      "color": "#9be9a8",
-      "weekday": 5,
-      "week": 0,
-      "week_start": "2025-11-28"
-    },
-    {
       "date": "2025-11-29",
       "contributionCount": 0,
       "color": "#ebedf0",
       "weekday": 6,
       "week": 0,
-      "week_start": "2025-11-28"
+      "week_start": "2025-11-29"
     },
     {
       "date": "2025-11-30",
@@ -3203,6 +3195,14 @@
       "contributionCount": 0,
       "color": "#ebedf0",
       "weekday": 5,
+      "week": 52,
+      "week_start": "2026-11-22"
+    },
+    {
+      "date": "2026-11-28",
+      "contributionCount": 0,
+      "color": "#ebedf0",
+      "weekday": 6,
       "week": 52,
       "week_start": "2026-11-22"
     }
