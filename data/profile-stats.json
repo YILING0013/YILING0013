@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "login": "YILING0013",
-  "generated_at": "2026-12-02T22:49:03.740430+00:00",
+  "generated_at": "2026-12-04T02:03:38.678028+00:00",
   "period": {
-    "start": "2025-12-02",
-    "end": "2026-12-01",
+    "start": "2025-12-04",
+    "end": "2026-12-03",
     "timezone": "UTC",
     "days": 365
   },
@@ -18,27 +18,27 @@
     ]
   },
   "totals": {
-    "stars": 7182,
+    "stars": 7187,
     "forks": 1179,
     "followers": 225,
-    "public_owned_repositories": 15,
-    "public_nonfork_repositories": 15,
-    "contributions": 97,
+    "public_owned_repositories": 13,
+    "public_nonfork_repositories": 13,
+    "contributions": 95,
     "active_days": 44,
     "longest_streak": 9,
     "commits": 90,
     "pull_requests": 1,
     "issues": 1,
     "reviews": 0,
-    "created_repositories": 5,
+    "created_repositories": 3,
     "restricted_contributions": 0,
-    "language_bytes": 16767102
+    "language_bytes": 16770354
   },
   "repositories": [
     {
       "name": "AI_NovelGenerator",
       "url": "https://github.com/YILING0013/AI_NovelGenerator",
-      "stars": 6583,
+      "stars": 6588,
       "forks": 1140,
       "languages": {
         "Python": 4255700,
@@ -79,7 +79,7 @@
       "stars": 78,
       "forks": 13,
       "languages": {
-        "JavaScript": 4128975,
+        "JavaScript": 4132227,
         "Python": 935785,
         "Rust": 360665,
         "Java": 89992,
@@ -187,128 +187,98 @@
         "JavaScript": 39160,
         "CSS": 345
       }
-    },
-    {
-      "name": "nai_desktop_releases",
-      "url": "https://github.com/YILING0013/nai_desktop_releases",
-      "stars": 0,
-      "forks": 0,
-      "languages": {}
-    },
-    {
-      "name": "nai_mobile_releases",
-      "url": "https://github.com/YILING0013/nai_mobile_releases",
-      "stars": 0,
-      "forks": 0,
-      "languages": {}
     }
   ],
   "languages": [
     {
       "name": "Python",
       "bytes": 5496706,
-      "percent": 32.78268361461629
+      "percent": 32.776326605866515
     },
     {
       "name": "JavaScript",
-      "bytes": 4823478,
-      "percent": 28.767511523458257
+      "bytes": 4826730,
+      "percent": 28.781324472935992
     },
     {
       "name": "TypeScript",
       "bytes": 3711353,
-      "percent": 22.13473145210186
+      "percent": 22.130439226267974
     },
     {
       "name": "Tcl",
       "bytes": 1309383,
-      "percent": 7.809238591141153
+      "percent": 7.807724273441097
     },
     {
       "name": "C#",
       "bytes": 366334,
-      "percent": 2.184837904606294
+      "percent": 2.18441423478598
     },
     {
       "name": "Rust",
       "bytes": 360665,
-      "percent": 2.151027649262228
+      "percent": 2.1506105357108147
     },
     {
       "name": "CSS",
       "bytes": 283166,
-      "percent": 1.6888189742031747
+      "percent": 1.6884914892076817
     },
     {
       "name": "HTML",
       "bytes": 144165,
-      "percent": 0.8598086896590716
+      "percent": 0.8596419610462604
     },
     {
       "name": "Java",
       "bytes": 89992,
-      "percent": 0.5367176748850219
+      "percent": 0.5366135980194574
     },
     {
       "name": "SCSS",
       "bytes": 79489,
-      "percent": 0.4740771541796549
+      "percent": 0.47398522416402183
     },
     {
       "name": "Less",
       "bytes": 78481,
-      "percent": 0.46806538184117924
+      "percent": 0.467974617590064
     },
     {
       "name": "PowerShell",
       "bytes": 15482,
-      "percent": 0.09233557474630977
+      "percent": 0.09231766962104676
     },
     {
       "name": "Inno Setup",
       "bytes": 3798,
-      "percent": 0.022651499346756525
+      "percent": 0.02264710691259111
     },
     {
       "name": "NSIS",
       "bytes": 2163,
-      "percent": 0.012900261476312364
+      "percent": 0.012897759939951178
     },
     {
       "name": "Lua",
       "bytes": 1256,
-      "percent": 0.0074908591836561865
+      "percent": 0.007489406604058567
     },
     {
       "name": "Batchfile",
       "bytes": 1191,
-      "percent": 0.007103195292782259
+      "percent": 0.007101817886491842
     }
   ],
   "days": [
-    {
-      "date": "2025-12-02",
-      "contributionCount": 0,
-      "color": "#ebedf0",
-      "weekday": 2,
-      "week": 0,
-      "week_start": "2025-12-02"
-    },
-    {
-      "date": "2025-12-03",
-      "contributionCount": 0,
-      "color": "#ebedf0",
-      "weekday": 3,
-      "week": 0,
-      "week_start": "2025-12-02"
-    },
     {
       "date": "2025-12-04",
       "contributionCount": 0,
       "color": "#ebedf0",
       "weekday": 4,
       "week": 0,
-      "week_start": "2025-12-02"
+      "week_start": "2025-12-04"
     },
     {
       "date": "2025-12-05",
@@ -316,7 +286,7 @@
       "color": "#ebedf0",
       "weekday": 5,
       "week": 0,
-      "week_start": "2025-12-02"
+      "week_start": "2025-12-04"
     },
     {
       "date": "2025-12-06",
@@ -324,7 +294,7 @@
       "color": "#ebedf0",
       "weekday": 6,
       "week": 0,
-      "week_start": "2025-12-02"
+      "week_start": "2025-12-04"
     },
     {
       "date": "2025-12-07",
@@ -2960,8 +2930,8 @@
     },
     {
       "date": "2026-11-01",
-      "contributionCount": 2,
-      "color": "#9be9a8",
+      "contributionCount": 0,
+      "color": "#ebedf0",
       "weekday": 0,
       "week": 48,
       "week_start": "2026-11-01"
@@ -3088,8 +3058,8 @@
     },
     {
       "date": "2026-11-17",
-      "contributionCount": 4,
-      "color": "#40c463",
+      "contributionCount": 2,
+      "color": "#9be9a8",
       "weekday": 2,
       "week": 50,
       "week_start": "2026-11-15"
@@ -3203,6 +3173,22 @@
       "contributionCount": 0,
       "color": "#ebedf0",
       "weekday": 2,
+      "week": 52,
+      "week_start": "2026-11-29"
+    },
+    {
+      "date": "2026-12-02",
+      "contributionCount": 2,
+      "color": "#9be9a8",
+      "weekday": 3,
+      "week": 52,
+      "week_start": "2026-11-29"
+    },
+    {
+      "date": "2026-12-03",
+      "contributionCount": 0,
+      "color": "#ebedf0",
+      "weekday": 4,
       "week": 52,
       "week_start": "2026-11-29"
     }
