@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="248" viewBox="0 0 440 248" role="img" aria-labelledby="title description">
 <title id="title">Languages</title>
-<desc id="description">GitHub Linguist code bytes across public owned non-fork repositories; not skill proficiency or time spent coding. Python: 5,496,706 bytes; JavaScript: 4,826,730 bytes; TypeScript: 3,711,353 bytes; Tcl: 1,309,383 bytes; C#: 366,334 bytes; Rust: 360,665 bytes; CSS: 283,166 bytes; HTML: 144,165 bytes; Java: 89,992 bytes; SCSS: 79,489 bytes; Less: 78,481 bytes; PowerShell: 15,482 bytes; Inno Setup: 3,798 bytes; NSIS: 2,163 bytes; Lua: 1,256 bytes; Batchfile: 1,191 bytes</desc>
+<desc id="description">GitHub Linguist code bytes across public owned non-fork repositories; not skill proficiency or time spent coding. Python: 5,499,941 bytes; JavaScript: 4,848,464 bytes; TypeScript: 3,711,353 bytes; Tcl: 1,309,383 bytes; C#: 366,334 bytes; Rust: 362,691 bytes; CSS: 283,166 bytes; HTML: 144,165 bytes; Java: 88,372 bytes; SCSS: 79,489 bytes; Less: 78,481 bytes; PowerShell: 15,482 bytes; Inno Setup: 3,798 bytes; NSIS: 2,163 bytes; Lua: 1,256 bytes; Batchfile: 1,177 bytes</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}.label{fill:#667b8d}.strong{fill:#24364a}.mono{font-family:Consolas,monospace}</style>
 <rect x=".5" y=".5" width="439" height="247" rx="16" fill="#f7fafc" stroke="#dbe8f2"/>
 <text x="25" y="33" font-size="16" font-weight="600" class="strong">Languages</text>
 <text x="25" y="59" font-size="12" class="label">Public non-fork code bytes</text>
 <defs><clipPath id="bar"><rect x="25" y="76" width="390" height="14" rx="7"/></clipPath></defs>
 <g clip-path="url(#bar)">
-<rect x="25.0000" y="76" width="127.8277" height="14" fill="#3a8dcc"/>
-<rect x="152.8277" y="76" width="112.2472" height="14" fill="#53b9be"/>
-<rect x="265.0748" y="76" width="86.3087" height="14" fill="#949bc4"/>
-<rect x="351.3836" y="76" width="30.4501" height="14" fill="#caa763"/>
-<rect x="381.8337" y="76" width="8.5192" height="14" fill="#85afca"/>
-<rect x="390.3529" y="76" width="24.6471" height="14" fill="#a8bac8"/>
+<rect x="25.0000" y="76" width="127.7098" height="14" fill="#3a8dcc"/>
+<rect x="152.7098" y="76" width="112.5823" height="14" fill="#53b9be"/>
+<rect x="265.2921" y="76" width="86.1784" height="14" fill="#949bc4"/>
+<rect x="351.4705" y="76" width="30.4041" height="14" fill="#caa763"/>
+<rect x="381.8747" y="76" width="8.5064" height="14" fill="#85afca"/>
+<rect x="390.3810" y="76" width="24.6190" height="14" fill="#a8bac8"/>
 </g>
 <circle cx="29" cy="114" r="4" fill="#3a8dcc"/>
 <text x="40" y="118" font-size="14" class="strong">Python</text>
-<text x="207" y="118" text-anchor="end" font-size="14" class="label">32.8%</text>
+<text x="207" y="118" text-anchor="end" font-size="14" class="label">32.7%</text>
 <circle cx="234" cy="114" r="4" fill="#53b9be"/>
 <text x="245" y="118" font-size="14" class="strong">JavaScript</text>
-<text x="412" y="118" text-anchor="end" font-size="14" class="label">28.8%</text>
+<text x="412" y="118" text-anchor="end" font-size="14" class="label">28.9%</text>
 <circle cx="29" cy="148" r="4" fill="#949bc4"/>
 <text x="40" y="152" font-size="14" class="strong">TypeScript</text>
 <text x="207" y="152" text-anchor="end" font-size="14" class="label">22.1%</text>
@@ -33,5 +33,5 @@
 <text x="245" y="186" font-size="14" class="strong">Other</text>
 <text x="412" y="186" text-anchor="end" font-size="14" class="label">6.3%</text>
 <path d="M 25,213 H 415" stroke="#dbe8f2"/>
-<text x="25" y="233" font-size="11" class="label">Code mix, not skill level · 2026-12-04 UTC</text>
+<text x="25" y="233" font-size="11" class="label">Code mix, not skill level · 2026-12-05 UTC</text>
 </svg>
