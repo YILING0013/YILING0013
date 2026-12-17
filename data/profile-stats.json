@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "login": "YILING0013",
-  "generated_at": "2026-12-16T12:32:27.506815+00:00",
+  "generated_at": "2026-12-17T07:23:07.932167+00:00",
   "period": {
-    "start": "2025-12-16",
-    "end": "2026-12-15",
+    "start": "2025-12-17",
+    "end": "2026-12-16",
     "timezone": "UTC",
     "days": 365
   },
@@ -18,9 +18,9 @@
     ]
   },
   "totals": {
-    "stars": 7479,
+    "stars": 7508,
     "forks": 1212,
-    "followers": 239,
+    "followers": 240,
     "public_owned_repositories": 14,
     "public_nonfork_repositories": 14,
     "contributions": 103,
@@ -38,7 +38,7 @@
     {
       "name": "AI_NovelGenerator",
       "url": "https://github.com/YILING0013/AI_NovelGenerator",
-      "stars": 6661,
+      "stars": 6668,
       "forks": 1156,
       "languages": {
         "Python": 4255700,
@@ -61,7 +61,7 @@
     {
       "name": "quad-retopology",
       "url": "https://github.com/YILING0013/quad-retopology",
-      "stars": 213,
+      "stars": 235,
       "forks": 15,
       "languages": {
         "Python": 225889
@@ -282,20 +282,12 @@
   ],
   "days": [
     {
-      "date": "2025-12-16",
-      "contributionCount": 0,
-      "color": "#ebedf0",
-      "weekday": 2,
-      "week": 0,
-      "week_start": "2025-12-16"
-    },
-    {
       "date": "2025-12-17",
       "contributionCount": 0,
       "color": "#ebedf0",
       "weekday": 3,
       "week": 0,
-      "week_start": "2025-12-16"
+      "week_start": "2025-12-17"
     },
     {
       "date": "2025-12-18",
@@ -303,7 +295,7 @@
       "color": "#ebedf0",
       "weekday": 4,
       "week": 0,
-      "week_start": "2025-12-16"
+      "week_start": "2025-12-17"
     },
     {
       "date": "2025-12-19",
@@ -311,7 +303,7 @@
       "color": "#ebedf0",
       "weekday": 5,
       "week": 0,
-      "week_start": "2025-12-16"
+      "week_start": "2025-12-17"
     },
     {
       "date": "2025-12-20",
@@ -319,7 +311,7 @@
       "color": "#ebedf0",
       "weekday": 6,
       "week": 0,
-      "week_start": "2025-12-16"
+      "week_start": "2025-12-17"
     },
     {
       "date": "2025-12-21",
@@ -3198,6 +3190,14 @@
       "contributionCount": 0,
       "color": "#ebedf0",
       "weekday": 2,
+      "week": 52,
+      "week_start": "2026-12-13"
+    },
+    {
+      "date": "2026-12-16",
+      "contributionCount": 0,
+      "color": "#ebedf0",
+      "weekday": 3,
       "week": 52,
       "week_start": "2026-12-13"
     }
