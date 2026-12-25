@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "login": "YILING0013",
-  "generated_at": "2026-12-24T07:29:54.547910+00:00",
+  "generated_at": "2026-12-25T07:44:18.680487+00:00",
   "period": {
-    "start": "2025-12-24",
-    "end": "2026-12-23",
+    "start": "2025-12-25",
+    "end": "2026-12-24",
     "timezone": "UTC",
     "days": 365
   },
@@ -18,9 +18,9 @@
     ]
   },
   "totals": {
-    "stars": 7861,
-    "forks": 1246,
-    "followers": 256,
+    "stars": 7909,
+    "forks": 1250,
+    "followers": 259,
     "public_owned_repositories": 15,
     "public_nonfork_repositories": 15,
     "contributions": 105,
@@ -38,7 +38,7 @@
     {
       "name": "AI_NovelGenerator",
       "url": "https://github.com/YILING0013/AI_NovelGenerator",
-      "stars": 6713,
+      "stars": 6720,
       "forks": 1162,
       "languages": {
         "Python": 4255700,
@@ -51,7 +51,7 @@
     {
       "name": "ChangeFolderIcon",
       "url": "https://github.com/YILING0013/ChangeFolderIcon",
-      "stars": 318,
+      "stars": 319,
       "forks": 9,
       "languages": {
         "C#": 98724,
@@ -59,21 +59,21 @@
       }
     },
     {
-      "name": "quad-retopology",
-      "url": "https://github.com/YILING0013/quad-retopology",
-      "stars": 284,
-      "forks": 20,
+      "name": "character-rig-craft",
+      "url": "https://github.com/YILING0013/character-rig-craft",
+      "stars": 291,
+      "forks": 27,
       "languages": {
-        "Python": 225889
+        "Python": 236401
       }
     },
     {
-      "name": "character-rig-craft",
-      "url": "https://github.com/YILING0013/character-rig-craft",
-      "stars": 254,
-      "forks": 23,
+      "name": "quad-retopology",
+      "url": "https://github.com/YILING0013/quad-retopology",
+      "stars": 286,
+      "forks": 20,
       "languages": {
-        "Python": 236401
+        "Python": 225889
       }
     },
     {
@@ -122,7 +122,7 @@
     {
       "name": "Shortcut_Hint",
       "url": "https://github.com/YILING0013/Shortcut_Hint",
-      "stars": 30,
+      "stars": 31,
       "forks": 1,
       "languages": {
         "TypeScript": 407975,
@@ -291,20 +291,12 @@
   ],
   "days": [
     {
-      "date": "2025-12-24",
-      "contributionCount": 0,
-      "color": "#ebedf0",
-      "weekday": 3,
-      "week": 0,
-      "week_start": "2025-12-24"
-    },
-    {
       "date": "2025-12-25",
       "contributionCount": 0,
       "color": "#ebedf0",
       "weekday": 4,
       "week": 0,
-      "week_start": "2025-12-24"
+      "week_start": "2025-12-25"
     },
     {
       "date": "2025-12-26",
@@ -312,7 +304,7 @@
       "color": "#ebedf0",
       "weekday": 5,
       "week": 0,
-      "week_start": "2025-12-24"
+      "week_start": "2025-12-25"
     },
     {
       "date": "2025-12-27",
@@ -320,7 +312,7 @@
       "color": "#ebedf0",
       "weekday": 6,
       "week": 0,
-      "week_start": "2025-12-24"
+      "week_start": "2025-12-25"
     },
     {
       "date": "2025-12-28",
@@ -3207,6 +3199,14 @@
       "contributionCount": 0,
       "color": "#ebedf0",
       "weekday": 3,
+      "week": 52,
+      "week_start": "2026-12-20"
+    },
+    {
+      "date": "2026-12-24",
+      "contributionCount": 0,
+      "color": "#ebedf0",
+      "weekday": 4,
       "week": 52,
       "week_start": "2026-12-20"
     }
