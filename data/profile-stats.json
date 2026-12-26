@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "login": "YILING0013",
-  "generated_at": "2026-12-25T07:44:18.680487+00:00",
+  "generated_at": "2026-12-26T07:22:15.929081+00:00",
   "period": {
-    "start": "2025-12-25",
-    "end": "2026-12-24",
+    "start": "2025-12-26",
+    "end": "2026-12-25",
     "timezone": "UTC",
     "days": 365
   },
@@ -18,9 +18,9 @@
     ]
   },
   "totals": {
-    "stars": 7909,
-    "forks": 1250,
-    "followers": 259,
+    "stars": 7947,
+    "forks": 1258,
+    "followers": 263,
     "public_owned_repositories": 15,
     "public_nonfork_repositories": 15,
     "contributions": 105,
@@ -38,14 +38,23 @@
     {
       "name": "AI_NovelGenerator",
       "url": "https://github.com/YILING0013/AI_NovelGenerator",
-      "stars": 6720,
-      "forks": 1162,
+      "stars": 6725,
+      "forks": 1165,
       "languages": {
         "Python": 4255700,
         "TypeScript": 3303378,
         "CSS": 10367,
         "JavaScript": 645,
         "Batchfile": 484
+      }
+    },
+    {
+      "name": "character-rig-craft",
+      "url": "https://github.com/YILING0013/character-rig-craft",
+      "stars": 320,
+      "forks": 32,
+      "languages": {
+        "Python": 236401
       }
     },
     {
@@ -59,18 +68,9 @@
       }
     },
     {
-      "name": "character-rig-craft",
-      "url": "https://github.com/YILING0013/character-rig-craft",
-      "stars": 291,
-      "forks": 27,
-      "languages": {
-        "Python": 236401
-      }
-    },
-    {
       "name": "quad-retopology",
       "url": "https://github.com/YILING0013/quad-retopology",
-      "stars": 286,
+      "stars": 289,
       "forks": 20,
       "languages": {
         "Python": 225889
@@ -94,7 +94,7 @@
     {
       "name": "novelai_local_web",
       "url": "https://github.com/YILING0013/novelai_local_web",
-      "stars": 81,
+      "stars": 82,
       "forks": 13,
       "languages": {
         "JavaScript": 4153961,
@@ -291,20 +291,12 @@
   ],
   "days": [
     {
-      "date": "2025-12-25",
-      "contributionCount": 0,
-      "color": "#ebedf0",
-      "weekday": 4,
-      "week": 0,
-      "week_start": "2025-12-25"
-    },
-    {
       "date": "2025-12-26",
       "contributionCount": 0,
       "color": "#ebedf0",
       "weekday": 5,
       "week": 0,
-      "week_start": "2025-12-25"
+      "week_start": "2025-12-26"
     },
     {
       "date": "2025-12-27",
@@ -312,7 +304,7 @@
       "color": "#ebedf0",
       "weekday": 6,
       "week": 0,
-      "week_start": "2025-12-25"
+      "week_start": "2025-12-26"
     },
     {
       "date": "2025-12-28",
@@ -3207,6 +3199,14 @@
       "contributionCount": 0,
       "color": "#ebedf0",
       "weekday": 4,
+      "week": 52,
+      "week_start": "2026-12-20"
+    },
+    {
+      "date": "2026-12-25",
+      "contributionCount": 0,
+      "color": "#ebedf0",
+      "weekday": 5,
       "week": 52,
       "week_start": "2026-12-20"
     }
