@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "login": "YILING0013",
-  "generated_at": "2026-12-30T08:00:32.614425+00:00",
+  "generated_at": "2026-12-31T08:00:14.958505+00:00",
   "period": {
-    "start": "2025-12-30",
-    "end": "2026-12-29",
+    "start": "2025-12-31",
+    "end": "2026-12-30",
     "timezone": "UTC",
     "days": 365
   },
@@ -18,27 +18,27 @@
     ]
   },
   "totals": {
-    "stars": 8078,
-    "forks": 1271,
-    "followers": 269,
-    "public_owned_repositories": 15,
-    "public_nonfork_repositories": 15,
-    "contributions": 105,
-    "active_days": 47,
+    "stars": 8128,
+    "forks": 1274,
+    "followers": 278,
+    "public_owned_repositories": 16,
+    "public_nonfork_repositories": 16,
+    "contributions": 107,
+    "active_days": 48,
     "longest_streak": 9,
-    "commits": 98,
+    "commits": 99,
     "pull_requests": 1,
     "issues": 1,
     "reviews": 0,
-    "created_repositories": 5,
+    "created_repositories": 6,
     "restricted_contributions": 0,
-    "language_bytes": 17258005
+    "language_bytes": 17474596
   },
   "repositories": [
     {
       "name": "AI_NovelGenerator",
       "url": "https://github.com/YILING0013/AI_NovelGenerator",
-      "stars": 6752,
+      "stars": 6759,
       "forks": 1168,
       "languages": {
         "Python": 4255700,
@@ -51,8 +51,8 @@
     {
       "name": "character-rig-craft",
       "url": "https://github.com/YILING0013/character-rig-craft",
-      "stars": 412,
-      "forks": 39,
+      "stars": 430,
+      "forks": 40,
       "languages": {
         "Python": 236401
       }
@@ -70,8 +70,8 @@
     {
       "name": "quad-retopology",
       "url": "https://github.com/YILING0013/quad-retopology",
-      "stars": 298,
-      "forks": 22,
+      "stars": 300,
+      "forks": 24,
       "languages": {
         "Python": 225889
       }
@@ -131,6 +131,18 @@
         "PowerShell": 1448,
         "JavaScript": 516,
         "HTML": 376
+      }
+    },
+    {
+      "name": "three-line-hair",
+      "url": "https://github.com/YILING0013/three-line-hair",
+      "stars": 23,
+      "forks": 0,
+      "languages": {
+        "Python": 113322,
+        "JavaScript": 74853,
+        "CSS": 16390,
+        "HTML": 12026
       }
     },
     {
@@ -210,101 +222,93 @@
   "languages": [
     {
       "name": "Python",
-      "bytes": 5962231,
-      "percent": 34.547625869849966
+      "bytes": 6075553,
+      "percent": 34.767916809063856
     },
     {
       "name": "JavaScript",
-      "bytes": 4848464,
-      "percent": 28.09400043631926
+      "bytes": 4923317,
+      "percent": 28.174139190399593
     },
     {
       "name": "TypeScript",
       "bytes": 3711353,
-      "percent": 21.505110237249323
+      "percent": 21.238562539586038
     },
     {
       "name": "Tcl",
       "bytes": 1309383,
-      "percent": 7.587105230297476
+      "percent": 7.4930659341137265
     },
     {
       "name": "C#",
       "bytes": 366334,
-      "percent": 2.1226903109600443
+      "percent": 2.096380368393066
     },
     {
       "name": "Rust",
       "bytes": 362691,
-      "percent": 2.101581266200815
+      "percent": 2.0755329622498855
     },
     {
       "name": "CSS",
-      "bytes": 283166,
-      "percent": 1.6407806116639785
+      "bytes": 299556,
+      "percent": 1.7142370558953124
     },
     {
       "name": "HTML",
-      "bytes": 144165,
-      "percent": 0.8353514789223899
+      "bytes": 156191,
+      "percent": 0.8938175165823576
     },
     {
       "name": "Java",
       "bytes": 88372,
-      "percent": 0.5120638219771056
+      "percent": 0.5057169848161297
     },
     {
       "name": "SCSS",
       "bytes": 79489,
-      "percent": 0.4605920556866219
+      "percent": 0.4548831915770757
     },
     {
       "name": "Less",
       "bytes": 78481,
-      "percent": 0.4547512878806096
+      "percent": 0.44911481787619006
     },
     {
       "name": "PowerShell",
       "bytes": 15482,
-      "percent": 0.0897090944173443
+      "percent": 0.08859718416379984
     },
     {
       "name": "Inno Setup",
       "bytes": 3798,
-      "percent": 0.02200717869765364
+      "percent": 0.021734408051550948
     },
     {
       "name": "NSIS",
       "bytes": 2163,
-      "percent": 0.012533314250401481
+      "percent": 0.012377968566483596
     },
     {
       "name": "Lua",
       "bytes": 1256,
-      "percent": 0.007277782107491567
+      "percent": 0.007187576754278039
     },
     {
       "name": "Batchfile",
       "bytes": 1177,
-      "percent": 0.006820023519520362
+      "percent": 0.006735491910657048
     }
   ],
   "days": [
-    {
-      "date": "2025-12-30",
-      "contributionCount": 0,
-      "color": "#ebedf0",
-      "weekday": 2,
-      "week": 0,
-      "week_start": "2025-12-30"
-    },
     {
       "date": "2025-12-31",
       "contributionCount": 0,
       "color": "#ebedf0",
       "weekday": 3,
       "week": 0,
-      "week_start": "2025-12-30"
+      "week_start": "2025-12-31"
     },
     {
       "date": "2026-01-01",
@@ -312,7 +316,7 @@
       "color": "#ebedf0",
       "weekday": 4,
       "week": 0,
-      "week_start": "2025-12-30"
+      "week_start": "2025-12-31"
     },
     {
       "date": "2026-01-02",
@@ -320,7 +324,7 @@
       "color": "#ebedf0",
       "weekday": 5,
       "week": 0,
-      "week_start": "2025-12-30"
+      "week_start": "2025-12-31"
     },
     {
       "date": "2026-01-03",
@@ -328,7 +332,7 @@
       "color": "#ebedf0",
       "weekday": 6,
       "week": 0,
-      "week_start": "2025-12-30"
+      "week_start": "2025-12-31"
     },
     {
       "date": "2026-01-04",
@@ -3207,6 +3211,14 @@
       "contributionCount": 0,
       "color": "#ebedf0",
       "weekday": 2,
+      "week": 52,
+      "week_start": "2026-12-27"
+    },
+    {
+      "date": "2026-12-30",
+      "contributionCount": 2,
+      "color": "#9be9a8",
+      "weekday": 3,
       "week": 52,
       "week_start": "2026-12-27"
     }
