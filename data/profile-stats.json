@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "login": "YILING0013",
-  "generated_at": "2027-01-01T08:32:09.265862+00:00",
+  "generated_at": "2027-01-02T07:50:22.494534+00:00",
   "period": {
-    "start": "2026-01-01",
-    "end": "2026-12-31",
+    "start": "2026-01-02",
+    "end": "2027-01-01",
     "timezone": "UTC",
     "days": 365
   },
@@ -18,9 +18,9 @@
     ]
   },
   "totals": {
-    "stars": 8170,
-    "forks": 1277,
-    "followers": 282,
+    "stars": 8190,
+    "forks": 1282,
+    "followers": 286,
     "public_owned_repositories": 16,
     "public_nonfork_repositories": 16,
     "contributions": 108,
@@ -38,8 +38,8 @@
     {
       "name": "AI_NovelGenerator",
       "url": "https://github.com/YILING0013/AI_NovelGenerator",
-      "stars": 6764,
-      "forks": 1168,
+      "stars": 6767,
+      "forks": 1170,
       "languages": {
         "Python": 4255700,
         "TypeScript": 3303378,
@@ -51,8 +51,8 @@
     {
       "name": "character-rig-craft",
       "url": "https://github.com/YILING0013/character-rig-craft",
-      "stars": 444,
-      "forks": 42,
+      "stars": 453,
+      "forks": 45,
       "languages": {
         "Python": 236401
       }
@@ -70,7 +70,7 @@
     {
       "name": "quad-retopology",
       "url": "https://github.com/YILING0013/quad-retopology",
-      "stars": 300,
+      "stars": 303,
       "forks": 24,
       "languages": {
         "Python": 225889
@@ -111,7 +111,7 @@
     {
       "name": "three-line-hair",
       "url": "https://github.com/YILING0013/three-line-hair",
-      "stars": 46,
+      "stars": 51,
       "forks": 1,
       "languages": {
         "Python": 113322,
@@ -303,20 +303,12 @@
   ],
   "days": [
     {
-      "date": "2026-01-01",
-      "contributionCount": 0,
-      "color": "#ebedf0",
-      "weekday": 4,
-      "week": 0,
-      "week_start": "2026-01-01"
-    },
-    {
       "date": "2026-01-02",
       "contributionCount": 0,
       "color": "#ebedf0",
       "weekday": 5,
       "week": 0,
-      "week_start": "2026-01-01"
+      "week_start": "2026-01-02"
     },
     {
       "date": "2026-01-03",
@@ -324,7 +316,7 @@
       "color": "#ebedf0",
       "weekday": 6,
       "week": 0,
-      "week_start": "2026-01-01"
+      "week_start": "2026-01-02"
     },
     {
       "date": "2026-01-04",
@@ -3219,6 +3211,14 @@
       "contributionCount": 1,
       "color": "#9be9a8",
       "weekday": 4,
+      "week": 52,
+      "week_start": "2026-12-27"
+    },
+    {
+      "date": "2027-01-01",
+      "contributionCount": 0,
+      "color": "#ebedf0",
+      "weekday": 5,
       "week": 52,
       "week_start": "2026-12-27"
     }
